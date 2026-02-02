@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Collaborative Canvas</title>
+  <style>
+    body { margin: 0; overflow: hidden; }
+    canvas { display: block; background: #fff; }
+    #tools { position: fixed; top: 10px; left: 10px; z-index: 100; }
+    #tools input, #tools button { margin-right: 5px; }
+  </style>
+</head>
+<body>
+
+<div id="tools">
+  <input type="color" id="color" value="#000000">
+  <input type="range" id="thickness" min="1" max="20" value="5">
+  <button id="eraser">Eraser</button>
+  <button id="undo">Undo</button>
+  <button id="redo">Redo</button>
+  <button id="clear">Clear</button>
+</div>
+
+
+<canvas id="canvas"></canvas>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
